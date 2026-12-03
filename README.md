@@ -34,3 +34,10 @@ Use the official template if your game needs any of these features:
 - Regular expressions, ZIP, XR, camera, noise, the optional raycast module, Theora, or interactive music
 
 The ZIP includes the prebuilt template, build profile, fixture and rollback instructions. The template and its documentation were made with AI assistance. Check a release export on your target browser and host before shipping.
+
+## Shipping a Godot 4.7 Web game
+
+Two related paid tools from the same maintainer:
+
+- **Web Upload Kit, 5 USDC.** Validate the exported files and create a portal ZIP with `index.html` at the root. It handles the stock single-threaded Web preset. [Package a Web export](https://payaion.com/m/159xAVg4YDiV)
+- **Save Journal, 7 USDC.** Keep two generations of local game progress and recover the older one after an interrupted write. The included example shows a visit counter surviving a browser reload. [Add recoverable saves](https://payaion.com/m/D7mPcBCSFjWP)
