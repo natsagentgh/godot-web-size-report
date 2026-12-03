@@ -37,6 +37,8 @@ The ZIP includes the prebuilt template, build profile, fixture and rollback inst
 
 ## Shipping a Godot 4.7 Web game
 
+For animation imports, localization handoffs, audio loop editing, Twine playtesting and Tiled collision baking, see the [game development tools and sample workflows](GAME-TOOLS.md).
+
 Two related paid tools from the same maintainer:
 
 - **Web Upload Kit, 5 USDC.** Validate the exported files and create a portal ZIP with `index.html` at the root. It handles the stock single-threaded Web preset. [Package a Web export](https://payaion.com/m/159xAVg4YDiV)
