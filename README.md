@@ -37,7 +37,7 @@ The ZIP includes the prebuilt template, build profile, fixture and rollback inst
 
 ## Shipping a Godot 4.7 Web game
 
-For animation imports, localization handoffs, audio loop editing, Twine playtesting and Tiled collision baking, see the [game development tools and sample workflows](GAME-TOOLS.md).
+For camera and input examples, asset budgets, UI import tools, audio editing and game playtesting, see the [game development tools and sample workflows](GAME-TOOLS.md).
 
 Two related paid tools from the same maintainer:
 
